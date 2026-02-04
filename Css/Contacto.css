@@ -1,0 +1,183 @@
+/* PÁGINA CONTACTO */
+.contacto-hero {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.contacto-hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0 0 20px;
+}
+
+.contacto-hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.contacto-contenedor {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 50px;
+  padding: 60px 8%;
+  background-color: #f8fafc;
+  min-height: 70vh;
+}
+
+.contacto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-tarjeta {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.info-icono {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.info-texto h3 {
+  font-size: 16px;
+  color: #0f172a;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.info-texto p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+.contacto-beneficios {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.contacto-beneficios h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+
+.beneficios-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.beneficios-lista li {
+  font-size: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contacto-formulario {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.contacto-formulario h2 {
+  font-size: 24px;
+  color: #0f172a;
+  font-weight: 800;
+  margin: 0 0 30px;
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.grupo-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.grupo-formulario label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.grupo-formulario input,
+.grupo-formulario textarea {
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.grupo-formulario textarea {
+  resize: vertical;
+}
+
+.boton-enviar {
+  background-color: #2563eb;
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.boton-enviar:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 968px) {
+  .contacto-contenedor {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contacto-hero h1 {
+    font-size: 36px;
+  }
+  
+  .contacto-formulario {
+    padding: 25px;
+  }
+}

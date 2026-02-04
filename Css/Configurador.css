@@ -1,0 +1,560 @@
+/* CONFIGURADOR DE PC - ESTILOS */
+
+section:nth-of-type(1) {
+    background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+section:nth-of-type(1) h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+    letter-spacing: -0.5px;
+}
+
+section:nth-of-type(1) p {
+    font-size: 18px;
+    font-weight: 300;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* CONTENEDOR PRINCIPAL DEL CONFIGURADOR */
+section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 30px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* TARJETA DE COMPONENTE */
+.componente-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.componente-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    border-color: #3b82f6;
+}
+
+/* ICONO DE COMPONENTE */
+.componente-icon {
+    width: 60px;
+    height: 60px;
+    background: #e0e7ff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 25px;
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.componente-icon-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* INFORMACIÓN DEL COMPONENTE */
+.componente-info {
+    flex: 1;
+}
+
+.componente-titulo {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.requerido {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.componente-seleccion {
+    font-size: 14px;
+    color: #9ca3af;
+    margin: 0;
+}
+
+/* BOTÓN SELECCIONAR */
+.btn-seleccionar {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-seleccionar:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.btn-seleccionar::before {
+    content: "+";
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* PANEL LATERAL - RESUMEN */
+.resumen-configuracion {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+}
+
+.resumen-lista {
+    margin: 10px 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resumen-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #1f2937;
+    border-bottom: 1px dashed #e5e7eb;
+    padding-bottom: 6px;
+}
+
+.resumen-item-precio {
+    font-weight: 700;
+    color: #3b82f6;
+}
+
+.resumen-titulo {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0 0 25px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.resumen-titulo::before {
+    content: "🛒";
+    font-size: 18px;
+}
+
+/* TIPO DE USO */
+.tipo-uso {
+    margin-bottom: 30px;
+}
+
+.tipo-uso-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4b5563;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.tipo-uso-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    background: white;
+    color: #1f2937;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tipo-uso-select:hover {
+    border-color: #3b82f6;
+}
+
+.tipo-uso-select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* PRECIO TOTAL */
+.precio-total {
+    border-top: 2px solid #e5e7eb;
+    padding-top: 20px;
+    margin-bottom: 25px;
+}
+
+.precio-total-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.precio-total-valor {
+    font-size: 36px;
+    font-weight: 700;
+    color: #3b82f6;
+    margin: 0;
+}
+
+/* BOTÓN GUARDAR CONFIGURACIÓN */
+.btn-guardar {
+    width: 100%;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-guardar:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.btn-guardar::before {
+    content: "💾";
+    font-size: 16px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1024px) {
+    section:nth-of-type(2) {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen-configuracion {
+        position: relative;
+        top: auto;
+    }
+
+    section:nth-of-type(1) h1 {
+        font-size: 36px;
+    }
+
+    section:nth-of-type(1) p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    section:nth-of-type(2) {
+        padding: 20px;
+    }
+
+    .componente-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .componente-icon {
+        margin-right: 0;
+    }
+
+    .resumen-configuracion {
+        margin-top: 30px;
+    }
+
+    section:nth-of-type(1) h1 {
+        font-size: 28px;
+    }
+
+    section:nth-of-type(1) p {
+        font-size: 14px;
+    }
+}
+
+/* MODAL DE COMPONENTES */
+.modal-componentes {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-contenido {
+    background: white;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border-bottom: 1px solid #e5e7eb;
+    background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+    color: white;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.btn-cerrar-modal {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-cerrar-modal:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+.modal-lista {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.modal-cargando,
+.modal-error,
+.modal-vacio {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.modal-error {
+    color: #dc2626;
+}
+
+/* ITEMS DEL MODAL */
+.modal-item {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+.modal-item:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.1);
+    background: #f0f4ff;
+}
+
+.modal-item-imagen {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.modal-item-info {
+    flex: 1;
+}
+
+.modal-item-info h4 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.modal-item-descripcion {
+    margin: 0 0 6px 0;
+    font-size: 12px;
+    color: #6b7280;
+    font-style: italic;
+}
+
+.specs-list {
+    margin: 6px 0;
+    padding-left: 20px;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.specs-list li {
+    margin: 2px 0;
+}
+
+.modal-item-footer {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.modal-item-precio {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #3b82f6;
+}
+
+.modal-item-stock {
+    margin: 0;
+    font-size: 11px;
+    color: #059669;
+    font-weight: 600;
+}
+
+.modal-item-stock.sin-stock {
+    color: #dc2626;
+}
+
+.btn-seleccionar-componente {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.btn-seleccionar-componente:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+/* SCROLLBAR PERSONALIZADO */
+.modal-lista::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal-lista::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.modal-lista::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 10px;
+}
+
+.modal-lista::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+@media (max-width: 640px) {
+    .modal-contenido {
+        max-width: 100%;
+        max-height: 90vh;
+    }
+
+    .modal-header {
+        padding: 20px;
+    }
+
+    .modal-header h2 {
+        font-size: 18px;
+    }
+
+    .modal-lista {
+        padding: 15px;
+    }
+
+    .modal-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .btn-seleccionar-componente {
+        margin-left: 0;
+        width: 100%;
+    }
+}
