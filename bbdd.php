@@ -2,18 +2,11 @@
 
     function db_connect()
     {
-        // Configuración  para Oracle Database
-        $host = "192.168.0.229";
-        $puerto = 1521;
-        $usuario = "conexion";          
-        $password = "Almi123";
-        $service_name = "XEPDB1"; // Service name de Oracle
-        
-        // String de conexión para Oracle (usando SERVICE_NAME en lugar de SID)
-        $connection_string = "(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST={$host})(PORT={$puerto}))(CONNECT_DATA=(SERVICE_NAME={$service_name})))";
-        
+        // Credenciales fuera del repo: copia config.example.php como config.php
+        $cfg = require __DIR__ . '/config.php';
+
         // Conectar a Oracle
-        $conn = oci_connect($usuario, $password, $connection_string, 'AL32UTF8');
+        $conn = oci_connect($cfg['usuario'], $cfg['password'], $cfg['connection_string'], 'AL32UTF8');
         
         if (!$conn) {
             $e = oci_error();
